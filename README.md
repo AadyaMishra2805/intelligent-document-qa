@@ -1,5 +1,4 @@
-# intelligent-document-qa
-AI-Powered Intelligent Q&A Assistant
+# AI-Powered Intelligent Q&A Assistant
 
 An AI-powered document question-answering system that allows users to upload PDF documents and ask natural language questions to retrieve the most relevant answers using semantic search and NLP techniques.
 
